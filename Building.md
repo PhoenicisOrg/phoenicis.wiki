@@ -23,7 +23,7 @@ You'll find the packaged version as a zip in phoenicis-dist/target. You can laun
 `sudo apt-get install maven openjdk-8-jdk openjfx`
 
 * clone repository <br>
-`git clone https://github.com/PlayOnLinux/POL-POM-5`
+`git clone https://github.com/PlayOnLinux/POL-POM-5.git`
 
 * set Java version <br>
 `export JAVA_HOME="/usr/lib/jvm/java-8-openjdk-amd64"` <br>
