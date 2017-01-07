@@ -1,0 +1,38 @@
+PoL can be configured via properties. 
+You find the default properties in `phoenicis-configuration/src/main/resources/OS.properties`. User specific properties in `application.user.settings` (usually `~/.PlayOnLinux-5/config.properties) override the default properties.
+
+### PoL installation directory
+__application.user.root__
+Default for Linux:
+```
+${user.home}/.PlayOnLinux-5
+```
+Default for Mac OS X:
+```
+${user.home}/Library/PlayOnMac-5
+```
+
+### Scripts repository
+__application.repository.configuration__
+
+Specifies the path where the [scripts](https://github.com/PlayOnLinux/Scripts) can be found.
+For git:
+```
+git+https://github.com/PlayOnLinux/Scripts
+```
+For local directory:
+```
+file://${application.user.repository}
+```
+It is also possible to combine multiple repositories:
+```
+git+https://github.com/PlayOnLinux/Scripts;file://${application.user.repository}
+```
+
+### Theme
+__application.theme__
+
+Available themes:
+- defaultTheme.css
+- darkTheme.css
+- hidpiTheme.css
