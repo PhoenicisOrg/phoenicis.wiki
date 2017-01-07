@@ -1,5 +1,11 @@
 PoL can be configured via properties. 
-You find the default properties in `phoenicis-configuration/src/main/resources/OS.properties`. User specific properties in `application.user.settings` (usually `~/.PlayOnLinux-5/config.properties) override the default properties.
+
+You find the default properties in `phoenicis-configuration/src/main/resources/OS.properties`. 
+
+User specific properties in `application.user.settings` override the default properties.<br>
+The user specific properties are by default:
+- Linux: `~/.PlayOnLinux-5/config.properties`
+- Mac OS X: `~/Library/PlayOnMac-5/config.properties`
 
 ### PoL installation directory
 __application.user.root__
