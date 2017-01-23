@@ -1,0 +1,100 @@
+The JavaFX GUI can be customized with CSS themes. The themes are located in
+```
+phoenicis-javafx/src/main/resources/com/playonlinux/javafx/themes/
+```
+__Content__
+* [CSS Elements](#css-elements)
+     * [Main Window Scene](#main-window-scene)
+     * [Logo](#logo)
+     * [Menu](#menu)
+     * [Left](#left)
+     * [Right](#right)
+     * [Miniature](#miniature)
+     * [Installation Wizard](#installation-wizard)
+     * [Console](#console)
+     * [Wine Tools](#wine-tools)
+* [Icons](#icons)
+
+# CSS Elements
+
+## Main Window Scene
+- mainWindowScene
+[[img/themes/mainWindowScene.png]]
+
+## Logo
+- logoText
+[[img/themes/logo.png]]
+
+## Menu
+- menuPane
+- menuPane > .tab-header-area .tab
+- menuPane > .tab-header-area .tab-label
+- menuPane > .tab-header-area .tab-header-background
+- menuPane > .tab-header-area .tab:selected
+- menuPane > .tab-header-area .tab:disabled
+[[img/themes/menuPane.png]]
+
+## Left
+- leftPane
+- leftPaneScrollbar
+- leftPaneScrollbar > .viewport
+- leftPaneScrollbar .scroll-bar:vertical
+- leftPaneScrollbar .increment-button, .leftPaneScrollbar .decrement-button
+- leftPaneScrollbar .scroll-bar:vertical .track
+- leftPaneScrollbar .scroll-bar:vertical .thumb
+- leftPaneInside
+- leftSpacer
+[[img/themes/leftPane.png]]
+- leftBarTitle
+[[img/themes/leftBarTitle.png]]
+- leftButton
+- leftButton:hover, .leftButton:selected
+[[img/themes/leftButton.png]]
+
+## Right
+- rightPane
+- rightPane > .viewport
+[[img/themes/rightPane.png]]
+
+## Miniature
+- rightPane .miniatureList
+- miniatureListElement
+- miniatureListElement:hover
+- miniatureImage
+- miniatureText
+[[img/themes/miniature.png]]
+
+## Installation Wizard
+### Presentation
+- presentationBackground
+- presentationScrollPane
+- presentationTextTitle
+- presentationText
+[[img/themes/presentation.png]]
+## Step
+- header
+[[img/themes/header.png]]
+- footer
+[[img/themes/footer.png]]
+- stepScrollPane
+- stepText
+
+## Console
+- console
+- console .viewport
+- consoleCommandType
+- consoleCommandType:focused
+- consoleText
+- consoleText.normal
+- consoleText.default
+- consoleText.error
+[[img/themes/console.png]]
+
+## Wine Tools
+- wineToolButton
+[[img/themes/wineToolButton.png]]
+- wineToolCaption
+[[img/themes/wineToolCaption.png]]
+
+# Icons
+TODO. See: [#501](https://github.com/PlayOnLinux/POL-POM-5/issues/501)
