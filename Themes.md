@@ -95,6 +95,7 @@ __Content__
 [[img/themes/footer.png]]
 - stepScrollPane
 - stepText
+- dragAndDropBox
 
 ## Console
 - console
