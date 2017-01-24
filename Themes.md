@@ -66,6 +66,10 @@ __Content__
 - appPanelMiniaturesPaneWrapper > .viewport
 [[img/themes/apps.png]]
 
+### App Description
+The app description can be customized in the file descriptionTemplate.html.
+[[img/themes/appDescription.png]]
+
 ## Containers
 - containerConfigurationPane
 - containerConfigurationPane > .grid
