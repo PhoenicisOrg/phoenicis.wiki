@@ -71,7 +71,8 @@ __Content__
 - presentationTextTitle
 - presentationText
 [[img/themes/presentation.png]]
-## Step
+
+### Step
 - header
 [[img/themes/header.png]]
 - footer
