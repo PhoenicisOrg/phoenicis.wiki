@@ -9,6 +9,7 @@ __Content__
      * [Menu](#menu)
      * [Left](#left)
      * [Right](#right)
+     * [Apps](#apps)
      * [Miniature](#miniature)
      * [Installation Wizard](#installation-wizard)
      * [Console](#console)
@@ -55,6 +56,14 @@ __Content__
 - rightPane
 - rightPane > .viewport
 [[img/themes/rightPane.png]]
+
+## Apps
+- appPresentation
+- appPresentation > *
+- appPanelMiniaturesPane
+- appPanelMiniaturesPaneWrapper
+- appPanelMiniaturesPaneWrapper > .viewport
+[[img/themes/apps.png]]
 
 ## Miniature
 - rightPane .miniatureList
