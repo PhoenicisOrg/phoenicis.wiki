@@ -52,6 +52,9 @@ __Content__
 - leftButton
 - leftButton:hover, .leftButton:selected
 [[img/themes/leftButton.png]]
+- searchBar
+- searchBar:hover
+[[img/themes/searchBar.png]]
 
 ## Right
 - rightPane
