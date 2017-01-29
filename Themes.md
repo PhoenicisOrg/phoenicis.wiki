@@ -47,14 +47,14 @@ __Content__
 - leftPaneInside
 - leftSpacer
 [[img/themes/leftPane.png]]
+- searchBar
+- searchBar:hover
+[[img/themes/searchBar.png]]
 - leftBarTitle
 [[img/themes/leftBarTitle.png]]
 - leftButton
 - leftButton:hover, .leftButton:selected
 [[img/themes/leftButton.png]]
-- searchBar
-- searchBar:hover
-[[img/themes/searchBar.png]]
 
 ## Right
 - rightPane
