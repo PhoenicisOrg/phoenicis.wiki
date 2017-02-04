@@ -1,4 +1,5 @@
 * [Build](https://github.com/PlayOnLinux/POL-POM-5/wiki/Build)
+* [Packages](https://github.com/PlayOnLinux/POL-POM-5/wiki/Packages)
 * [Run](https://github.com/PlayOnLinux/POL-POM-5/wiki/Run)
      * [JavaFX](https://github.com/PlayOnLinux/POL-POM-5/wiki/Run#JavaFX)
      * [CLI](https://github.com/PlayOnLinux/POL-POM-5/wiki/Run#CLI)
