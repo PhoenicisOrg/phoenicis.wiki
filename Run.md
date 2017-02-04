@@ -1,12 +1,12 @@
 # JavaFX
 ```
-Phoenicis-JavaFX.sh
+phoenicis-javafx
 ```
 
 # CLI
 ```
-Phoenicis-CLI.sh -install Notepad++
+phoenicis-cli -install Notepad++
 ```
 ```
-Phoenicis-CLI.sh -run Notepad++
+phoenicis-cli -run Notepad++
 ```
