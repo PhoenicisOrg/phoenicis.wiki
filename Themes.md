@@ -70,7 +70,10 @@ __Content__
 [[img/themes/apps.png]]
 
 ### App Description
-The app description can be customized in the file descriptionTemplate.html.
+- descriptionTitle
+[[img/themes/appDescriptionTitle.png]]
+
+The app description text is HTML in a WebView. It can be customized in the file description.css.
 [[img/themes/appDescription.png]]
 
 ## Containers
