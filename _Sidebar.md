@@ -2,7 +2,7 @@
 * [Packages](https://github.com/PlayOnLinux/POL-POM-5/wiki/Packages)
 * Develop
      * IDEs
-          * Eclipse
+          * [Eclipse](https://github.com/PlayOnLinux/POL-POM-5/wiki/Eclipse)
           * [IntelliJ IDEA](https://github.com/PlayOnLinux/POL-POM-5/wiki/IntelliJ-IDEA)
 * [Run](https://github.com/PlayOnLinux/POL-POM-5/wiki/Run)
      * [JavaFX](https://github.com/PlayOnLinux/POL-POM-5/wiki/Run#JavaFX)
