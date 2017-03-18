@@ -18,7 +18,7 @@ Default for Mac OS X:
 ${user.home}/Library/PlayOnMac-5
 ```
 
-### Scripts repository
+### [Scripts repository](https://github.com/PlayOnLinux/POL-POM-5/wiki/Repository)
 __application.repository.configuration__
 
 Specifies the path where the [scripts](https://github.com/PlayOnLinux/Scripts) can be found.
