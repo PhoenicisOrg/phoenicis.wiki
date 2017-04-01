@@ -33,6 +33,7 @@ __Content__
 - menuPane > .tab-header-area .tab-label
 - menuPane > .tab-header-area .tab-header-background
 - menuPane > .tab-header-area .tab:selected
+- menuPane > .tab-header-area .tab:selected .focus-indicator
 - menuPane > .tab-header-area .tab:disabled
 [[img/themes/menuPane.png]]
 
