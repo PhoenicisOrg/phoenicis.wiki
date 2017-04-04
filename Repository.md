@@ -5,7 +5,7 @@ There are several possible repository types which can be set in the [properties]
 - Git
 - local directory
 
-When multiple repositories are specified and a script is available in more than one repository, the latest entry in the list will be selected.
+When multiple repositories are specified and a script is available in more than one repository, the first entry in the list will be selected (i.e. repository hierarchy is from left to right).
 
 ### Git
 The git repository is cloned to a folder in `application.user.cache` on first access. Later on, this folder is updated via `git pull` (every time you start Phoenicis).
