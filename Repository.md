@@ -29,7 +29,7 @@ To add a Git repository to POL 5, the user needs to add
 ```
 git+<path to git repository>
 ```
-as the URI to the the repository, where `<path to git repository>` needs to be substituted by an URL leading to the wanted git repository.
+as the URI to the repository, where `<path to git repository>` needs to be substituted by an URL leading to the wanted git repository.
 
 An example for a Git repository would be:
 ```
