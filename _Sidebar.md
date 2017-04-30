@@ -5,6 +5,7 @@
           * [Eclipse](https://github.com/PlayOnLinux/POL-POM-5/wiki/Eclipse)
           * [IntelliJ IDEA](https://github.com/PlayOnLinux/POL-POM-5/wiki/IntelliJ-IDEA)
 * [Run](https://github.com/PlayOnLinux/POL-POM-5/wiki/Run)
+     * [Installation](https://github.com/PlayOnLinux/POL-POM-5/wiki/Installation)
      * [JavaFX](https://github.com/PlayOnLinux/POL-POM-5/wiki/Run#JavaFX)
      * [CLI](https://github.com/PlayOnLinux/POL-POM-5/wiki/Run#CLI)
      * [Show games in native Steam](https://github.com/PlayOnLinux/POL-POM-5/wiki/Run#Show-games-in-native-Steam)
