@@ -50,6 +50,7 @@ __Content__
 [[img/themes/leftPane.png]]
 - searchBar
 - searchBar:hover
+- searchCleanButton
 [[img/themes/searchBar.png]]
 - leftBarTitle
 [[img/themes/leftBarTitle.png]]
