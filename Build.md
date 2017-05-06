@@ -36,3 +36,6 @@ You'll find the packaged version as a zip in phoenicis-dist/target. You can laun
 
 * run <br>
      You'll find the packaged version as a zip in phoenicis-dist/target. You can launch it by unzipping phoenicis-dist.zip and running PlayOnLinux.sh.
+
+### Troubleshooting
+* `Exception in thread "main" java.lang.UnsupportedClassVersionError: org/phoenicis/javafx/JavaFXApplication : Unsupported major.minor version 52.0`: your Java version is too old, see these [instructions](https://wiki.archlinux.org/index.php/java#Switching_between_JVM) to switch to at least Java 8
