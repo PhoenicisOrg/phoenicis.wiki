@@ -15,7 +15,7 @@
 `mvn clean package`
 
 * run <br>
-You'll find the packaged version as a zip in phoenicis-dist/target. You can launch it by unzipping phoenicis-dist.zip and running PlayOnLinux.sh.
+You'll find the packaged version as a zip in phoenicis-dist/target. You can launch it by unzipping phoenicis-dist.zip and running `phoenicis.sh`.
 
 # Arch (64bit)
 * dependencies (set JAVA_HOME to "/usr/lib/jvm/java-8-openjdk" after installing jdk8-openjdk, but before installing openjfx) <br>
