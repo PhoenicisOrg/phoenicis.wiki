@@ -78,6 +78,9 @@ __Content__
 The app description text is HTML in a WebView. It can be customized in the file description.css.
 [[img/themes/appDescription.png]]
 
+- appMiniature
+[[img/themes/appDescriptionMiniature.png]]
+
 ## Containers
 - containerConfigurationPane
 - containerConfigurationPane > .grid
