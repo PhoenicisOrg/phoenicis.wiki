@@ -47,16 +47,27 @@ __Content__
 - leftPaneScrollbar .scroll-bar:vertical .thumb
 - leftPaneInside
 - leftSpacer
+
 [[img/themes/leftPane.png]]
 - searchBar
 - searchBar:hover
 - searchCleanButton
+
 [[img/themes/searchBar.png]]
 - leftBarTitle
+
 [[img/themes/leftBarTitle.png]]
 - leftButton
 - leftButton:hover, .leftButton:selected
+
 [[img/themes/leftButton.png]]
+- listChooser
+  - listIcon
+  - compactList
+  - detailsList
+  - iconsList
+
+[[img/themes/listChooser.png]]
 
 ## Right
 - rightPane
