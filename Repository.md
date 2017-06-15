@@ -65,7 +65,7 @@ To add a local repository to Phoenicis, please add the object
 ```
 to the `repositories.json` file, where `<path to local directory>` describes the path to the local directory of the user inside which the repository is located.
 
-An examples for a local repository object would be:
+An example for a local repository object would be:
 ```json
 {
    "repositoryLocation":"/home/marc/POL-5-repository",
