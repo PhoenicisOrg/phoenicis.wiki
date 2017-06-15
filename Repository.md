@@ -5,24 +5,24 @@ There are several possible repository types, which can be set in the `repositori
 - Git
 - local directory
 
-The content inside the `repositories.json` file is a json array or repository objects.
+The content inside the `repositories.json` file is a json array of `repository` objects.
 
 When multiple repositories are specified and a script is available in more than one repository, the first entry in the list will be selected (i.e. repository hierarchy is from left to right).
 
 ### Java classpath
-A POL 5 Java classpath repository is a repository contained inside the Java classpath of POL 5.
+A Phoenicis Java classpath repository is a repository contained inside the Java classpath of Phoenicis.
 
-To add a repository contained inside the Java classpath, the user needs to add 
+To add a repository contained inside the Java classpath, please add the object
 ```json
 {
    "type":"classpath",
    "packagePath":"<classpath to repository>"
 }
 ```
-as the URI to the the repository.
-Inside this URI `<classpath to repository>` needs to be substituted by the correct path to the repository folder inside the classpath.
+to the `repositories.json` file.
+Inside this object `<classpath to repository>` needs to be substituted by the correct path to the repository folder inside the classpath.
 
-An example for a Java classpath repository would be:
+An example for a Java classpath repository object would be:
 ```json
 {
    "type":"classpath",
@@ -31,18 +31,18 @@ An example for a Java classpath repository would be:
 ```
 
 ### Git
-A POL 5 Git repository is a repository, which is located inside a Git repository, which can be found on GitHub for example.
+A Phoenicis Git repository is a repository, which is located inside a Git repository, which can be found on GitHub for example.
 
-To add a Git repository to POL 5, the user needs to add
+To add a Git repository to POL 5, please add the object
 ```json
 {
    "type":"git",
    "gitRepositoryUri":"<path to git repository>"
 }
 ```
-as the URI to the repository, where `<path to git repository>` needs to be substituted by an URL leading to the wanted git repository.
+to the `repositories.json` file, where `<path to git repository>` needs to be substituted by an URL leading to the wanted git repository.
 
-An example for a Git repository would be:
+An example for a Git repository object would be:
 ```json
 {
    "type":"git",
@@ -53,19 +53,19 @@ An example for a Git repository would be:
 The git repository is cloned to a folder in `application.user.cache` on first access. Later on, this folder is updated via `git pull` (every time you start Phoenicis).
 
 ### Local directory
-Another type of POL 5 repository is a local repository.
-A local repository is located in a directory on the computer of the user.
+Another type of Phoenicis repository is a local repository.
+A local repository is located in a directory on your computer.
 
-To add a local repository to POL 5, the user needs to add
+To add a local repository to Phoenicis, please add the object
 ```json
 {
    "repositoryLocation":"<path to local directory>",
    "type":"local"
 }
 ```
-as the URI to the the repository, where `<path to local directory>` describes the path to the local directory of the user inside which the repository is located.
+to the `repositories.json` file, where `<path to local directory>` describes the path to the local directory of the user inside which the repository is located.
 
-An examples for a local repository would be:
+An examples for a local repository object would be:
 ```json
 {
    "repositoryLocation":"/home/marc/POL-5-repository",
