@@ -12,5 +12,6 @@
 * [Shortcuts](https://github.com/PlayOnLinux/POL-POM-5/wiki/Shortcuts)
 * [Repository](https://github.com/PlayOnLinux/POL-POM-5/wiki/Repository)
 * [Themes](https://github.com/PlayOnLinux/POL-POM-5/wiki/Themes)
+* [Translation](https://github.com/PlayOnLinux/POL-POM-5/wiki/Translation)
 * [Properties](https://github.com/PlayOnLinux/POL-POM-5/wiki/Properties)
 * [Contact](https://github.com/PlayOnLinux/POL-POM-5/wiki/Getting-in-contact-with-the-team)
