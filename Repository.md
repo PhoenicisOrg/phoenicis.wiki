@@ -37,16 +37,18 @@ To add a Git repository to POL 5, please add the object
 ```json
 {
    "type":"git",
-   "gitRepositoryUri":"<path to git repository>"
+   "gitRepositoryUri":"<path to git repository>",
+   "branch":"<branch>"
 }
 ```
-to the `repositories.json` file, where `<path to git repository>` needs to be substituted by an URL leading to the wanted git repository.
+to the `repositories.json` file, where `<path to git repository>` needs to be substituted by an URL leading to the wanted git repository and `<branch>` by the name of the branch containing the repository.
 
 An example for a Git repository object would be:
 ```json
 {
    "type":"git",
-   "gitRepositoryUri":"https://github.com/PlayOnLinux/Scripts"
+   "gitRepositoryUri":"https://github.com/PlayOnLinux/Scripts",
+   "branch":"master"
 }
 ```
 
