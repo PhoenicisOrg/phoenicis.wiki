@@ -9,6 +9,7 @@
      * [JavaFX](https://github.com/PlayOnLinux/POL-POM-5/wiki/Run#JavaFX)
      * [CLI](https://github.com/PlayOnLinux/POL-POM-5/wiki/Run#CLI)
      * [Show games in native Steam](https://github.com/PlayOnLinux/POL-POM-5/wiki/Run#Show-games-in-native-Steam)
+     * [Troubleshooting](https://github.com/PlayOnLinux/POL-POM-5/wiki/Troubleshooting)
 * [Shortcuts](https://github.com/PlayOnLinux/POL-POM-5/wiki/Shortcuts)
 * [Repository](https://github.com/PlayOnLinux/POL-POM-5/wiki/Repository)
 * [Themes](https://github.com/PlayOnLinux/POL-POM-5/wiki/Themes)
