@@ -4,7 +4,7 @@
 `sudo apt-get install maven openjdk-8-jdk openjfx`
 
 * clone repository <br>
-`git clone https://github.com/PlayOnLinux/POL-POM-5`
+`git clone https://github.com/PhoenicisOrg/POL-POM-5`
 
 * set Java version <br>
 `export JAVA_HOME="/usr/lib/jvm/java-8-openjdk-amd64"` <br>
@@ -24,7 +24,7 @@ You'll find the packaged version as a zip in phoenicis-dist/target. You can laun
      java-openjfx <br>
      gradle-1.8 (AUR)
 * clone repository <br>
-`git clone https://github.com/PlayOnLinux/POL-POM-5`
+`git clone https://github.com/PhoenicisOrg/POL-POM-5`
 
 * set Java version <br>
 `export JAVA_HOME="/usr/lib/jvm/java-8-openjdk"` <br>
