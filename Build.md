@@ -5,6 +5,8 @@
 
 * clone repository <br>
 `git clone https://github.com/PhoenicisOrg/POL-POM-5`
+    - or without username/password <br>
+    `git clone git://github.com/PhoenicisOrg/POL-POM-5.git`
 
 * set Java version <br>
 `export JAVA_HOME="/usr/lib/jvm/java-8-openjdk-amd64"` <br>
@@ -26,6 +28,8 @@ You'll find the packaged version as a zip in phoenicis-dist/target. You can laun
      gradle-1.8 (AUR)
 * clone repository <br>
 `git clone https://github.com/PhoenicisOrg/POL-POM-5`
+    - or without username/password <br>
+    `git clone git://github.com/PhoenicisOrg/POL-POM-5.git`
 
 * set Java version <br>
 `export JAVA_HOME="/usr/lib/jvm/java-8-openjdk"` <br>
