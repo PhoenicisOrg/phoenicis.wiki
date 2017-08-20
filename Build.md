@@ -1,7 +1,7 @@
 # Ubuntu 16.04
 * dependencies <br>
 `sudo apt-get update` <br>
-`sudo apt-get install maven openjdk-8-jdk openjfx`
+`sudo apt-get install git maven openjdk-8-jdk openjfx`
 
 * clone repository <br>
 `git clone https://github.com/PhoenicisOrg/POL-POM-5`
@@ -19,6 +19,7 @@ You'll find the packaged version as a zip in phoenicis-dist/target. You can laun
 
 # Arch (64bit)
 * dependencies (set JAVA_HOME to "/usr/lib/jvm/java-8-openjdk" after installing jdk8-openjdk, but before installing openjfx) <br>
+     git <br>
      maven <br>
      jdk8-openjdk <br>
      java-openjfx <br>
