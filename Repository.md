@@ -6,6 +6,16 @@ There are several possible repository types, which can be set in the `repositori
 - local directory
 
 The content inside the `repositories.json` file is a json array of `repository` objects.
+For example:
+```JSON
+[    
+    {
+        "type":"git",
+        "gitRepositoryUri":"https://github.com/PlayOnLinux/Scripts",
+        "branch":"master"
+    }
+]
+```
 
 When multiple repositories are specified and a script is available in more than one repository, the first entry in the list will be selected (i.e. repository hierarchy is from left to right).
 
