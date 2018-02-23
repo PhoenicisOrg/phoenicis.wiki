@@ -6,6 +6,7 @@ There are several possible repository types, which can be set in the `repositori
 - local directory
 
 The content inside the `repositories.json` file is a json array of `repository` objects.
+
 For example:
 ```JSON
 [    
